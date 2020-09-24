@@ -15,8 +15,7 @@ Welcome to the ruka_DiscordBot wiki!
 Kamu harus mengedit file `token.js` . Anda kemudian harus melengkapinya dengan informasi Anda.
 
 API keys yang diperlukan:
-
-​* RainbowSix(R6) API key (Email, Password) digunakan untuk RainbowSix command
+* RainbowSix(R6) API key (Email, Password) digunakan untuk RainbowSix command
 * [osu!](https://osu.ppy.sh/p/api) API key digunakan untuk osu! command
 
 Jika kamu tidak memiliki API key , kamu boleh mengosongkannya. Tapi, command yang membutuhkan API key tidak akan aktif!
