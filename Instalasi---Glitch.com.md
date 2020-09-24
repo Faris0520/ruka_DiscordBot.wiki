@@ -6,7 +6,7 @@ Welcome to the ruka_DiscordBot wiki!
 
 2. Di Glitch.com, klik `New Project` yang berada di kanan atas.
  
-3.Klik Opsi `Import From GitHub`. Dan Masukkan link ini : `https://github.com/Faris0520/ruka_DiscordBot.git`
+3. Klik Opsi `Import From GitHub`. Dan Masukkan link ini : `https://github.com/Faris0520/ruka_DiscordBot.git`
 
 3. Tunggu beberapa saat dan Projectmu sudah siap!
 
